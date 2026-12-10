@@ -1,497 +1,208 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sylvarin Tech - Elite Cloud & DevOps Solutions</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sylvarin Tech | AI, Cloud &amp; DevOps Consulting</title>
+<meta name="description" content="Sylvarin Tech builds practical AI solutions (assistants, agents, automation and LLMOps) and the cloud and DevOps infrastructure to run them on AWS, Azure and Google Cloud. Book a free 30-minute call.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sylvarin.tech/">
+<meta name="theme-color" content="#161312">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sylvarin Tech">
+<meta property="og:title" content="Sylvarin Tech | AI, Cloud &amp; DevOps Consulting">
+<meta property="og:description" content="Sylvarin Tech builds practical AI solutions (assistants, agents, automation and LLMOps) and the cloud and DevOps infrastructure to run them on AWS, Azure and Google Cloud. Book a free 30-minute call.">
+<meta property="og:url" content="https://sylvarin.tech/">
+<meta property="og:image" content="https://sylvarin.tech/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sylvarin Tech | AI, Cloud &amp; DevOps Consulting">
+<meta name="twitter:description" content="Sylvarin Tech builds practical AI solutions (assistants, agents, automation and LLMOps) and the cloud and DevOps infrastructure to run them on AWS, Azure and Google Cloud. Book a free 30-minute call.">
+<meta name="twitter:image" content="https://sylvarin.tech/og-image.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://sylvarin.tech/#organization", "name": "Sylvarin Tech", "url": "https://sylvarin.tech/", "logo": "https://sylvarin.tech/logo.png", "image": "https://sylvarin.tech/og-image.jpg", "email": "info@sylvarintech.com", "description": "AI, cloud and DevOps consulting: AI assistants, agents and automation, LLMOps, cloud architecture, CI/CD, Kubernetes and SAP on the cloud.", "areaServed": "Worldwide", "knowsAbout": ["Generative AI", "Retrieval-augmented generation", "AI agents", "LLMOps", "AI security", "Cloud architecture", "DevOps", "Kubernetes", "Infrastructure as Code", "SAP on cloud", "AWS", "Microsoft Azure", "Google Cloud"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI assistants and chatbots (RAG)"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI agents and workflow automation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI product features"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "LLMOps and AI platform engineering"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI security and governance"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI strategy and readiness"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloud architecture and migration"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "DevOps, CI/CD and Infrastructure as Code"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kubernetes and containers"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloud security and compliance"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Monitoring and observability"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cloud cost optimization"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "SAP on the cloud"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What kinds of businesses do you work with?", "acceptedAnswer": {"@type": "Answer", "text": "Startups, small and mid-sized companies, and teams inside larger organizations that need a specific AI or cloud project delivered. If you are not sure whether we are a fit, a free 30-minute call is the quickest way to find out."}}, {"@type": "Question", "name": "Which AI models and platforms do you use?", "acceptedAnswer": {"@type": "Answer", "text": "We choose based on your data, budget and compliance needs. Common options include OpenAI and Azure OpenAI, Anthropic Claude, Amazon Bedrock, Google Vertex AI, and open-source models when self-hosting makes more sense."}}, {"@type": "Question", "name": "Will our data be used to train AI models?", "acceptedAnswer": {"@type": "Answer", "text": "We design solutions so your data stays under your control, for example by using business API plans that do not train on your inputs, or by hosting models inside your own cloud account. We walk you through the options before anything is built."}}, {"@type": "Question", "name": "Can you work with our existing team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We can build alongside your engineers, review your architecture, or take ownership of a defined piece of work and hand it over with documentation."}}, {"@type": "Question", "name": "How much does a project cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on scope. After a free call we send a written proposal with a clear scope, timeline and cost estimate, so you know what you are agreeing to before any work starts."}}, {"@type": "Question", "name": "Where are you based, and which time zones do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We work remotely and schedule calls across time zones in Asia, Europe, the Middle East and the Americas."}}]}</script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <i class="fas fa-cloud-arrow-up"></i>
-                <span>Sylvarin Tech</span>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#solutions" class="nav-link">Solutions</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><a href="#contact" class="nav-link cta-btn">Get Started</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="./" aria-label="Sylvarin Tech home"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg-h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E43D12"/><stop offset="1" stop-color="#EFB11D"/></linearGradient></defs><path fill="url(#lg-h)" d="M9 26a7.5 7.5 0 0 1-1-14.9A9.5 9.5 0 0 1 26 12.6 6.8 6.8 0 0 1 24.6 26H9Z"/><path d="M16 22v-8.5m-3.6 3.6L16 13.5l3.6 3.6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sylvarin Tech</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="ai-services.html">AI Services</a></li><li><a href="cloud-devops.html">Cloud &amp; DevOps</a></li><li><a href="./#process">How we work</a></li><li><a href="./#faq">FAQ</a></li>
+      <li><a class="btn btn-primary" href="./#contact">Book a free call</a></li>
+    </ul>
+  </div>
+</header>
+<main id="main">
+<section class="hero dark grid-bg">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">AI &middot; Cloud &middot; DevOps</span>
+      <h1>Put <span class="grad-text">AI</span> to work, on cloud infrastructure built to last.</h1>
+      <p class="lead">We design, build and run practical AI solutions such as assistants, agents and automation, together with the cloud and DevOps foundations they need on AWS, Azure and Google Cloud.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://calendly.com/sylvarin-info" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Book a free 30-minute call</a>
+        <a class="btn btn-ghost" href="ai-services.html">Explore AI services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <p class="hero-note">No obligation. Tell us what you want to achieve and we&rsquo;ll tell you honestly whether AI is the right tool for it.</p>
+    </div>
+    <div class="stack" aria-label="What we build">
+      <div class="stack-layer top"><div class="stack-label">AI applications</div><div class="stack-title">Assistants, agents &amp; automation</div><ul class="chips"><li>Chat on your data</li><li>Document processing</li><li>AI agents</li><li>Workflow automation</li></ul></div>
+      <div class="stack-layer"><div class="stack-label">AI platform</div><div class="stack-title">Models, evaluation &amp; guardrails</div><ul class="chips"><li>Azure OpenAI</li><li>Amazon Bedrock</li><li>Vertex AI</li><li>Open-source LLMs</li></ul></div>
+      <div class="stack-layer"><div class="stack-label">Cloud &amp; DevOps</div><div class="stack-title">Infrastructure that scales</div><ul class="chips"><li>AWS</li><li>Azure</li><li>Google Cloud</li><li>Kubernetes</li><li>Terraform</li><li>CI/CD</li></ul></div>
+    </div>
+  </div>
+</section>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-background">
-            <div class="hero-particles"></div>
-        </div>
-        <div class="hero-content">
-            <h1 class="hero-title">
-                <span class="highlight">Elite Cloud</span> & DevOps Solutions
-                <br>for the <span class="gradient-text">Digital Future</span>
-            </h1>
-            <p class="hero-subtitle">
-                Transform your infrastructure with cutting-edge cloud architecture, 
-                automated DevOps pipelines, and enterprise-grade security solutions.
-            </p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">
-                    <i class="fas fa-rocket"></i>
-                    Start Your Journey
-                </a>
-                <a href="#services" class="btn btn-secondary">
-                    <i class="fas fa-play"></i>
-                    Explore Services
-                </a>
-            </div>
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-number">500+</span>
-                    <span class="stat-label">Projects Delivered</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">99.9%</span>
-                    <span class="stat-label">Uptime Achieved</span>
-                </div>
-                <div class="stat">
-                    <span class="stat-number">24/7</span>
-                    <span class="stat-label">Expert Support</span>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>AI and the infrastructure it runs on</h2>
+      <p class="lead">AI is only useful once it runs reliably in production. We cover both sides: the AI itself, and the cloud platform that keeps it secure, fast and affordable.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="12" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.5" r="1"/><path d="M9 13.5v1M15 13.5v1M1.5 13v2M22.5 13v2"/></svg></div><h3>AI Services</h3>
+        <p>Practical AI that saves time or adds new capabilities, built on your data, measured and secured.</p>
+        <ul class="checks"><li>AI assistants &amp; chatbots on your own data</li><li>AI agents &amp; workflow automation</li><li>AI features inside your product</li><li>LLMOps, evaluation &amp; AI security</li><li>AI strategy &amp; readiness</li></ul>
+        <a class="btn btn-primary" href="ai-services.html">See AI services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="pillar reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19a5 5 0 0 1-.6-10A6.5 6.5 0 0 1 19 10.5 4.25 4.25 0 0 1 18 19H7Z"/></svg></div><h3>Cloud &amp; DevOps</h3>
+        <p>Cloud platforms and delivery pipelines that help your team ship faster with less risk.</p>
+        <ul class="checks"><li>Cloud architecture &amp; migration on AWS, Azure and GCP</li><li>CI/CD pipelines &amp; Infrastructure as Code</li><li>Kubernetes &amp; containers</li><li>Security, monitoring &amp; cost optimization</li><li>SAP workloads on the cloud</li></ul>
+        <a class="btn btn-outline" href="cloud-devops.html">See cloud &amp; DevOps services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-        <div class="container">
-            <div class="section-header">
-                <h2>Our <span class="gradient-text">Premium Services</span></h2>
-                <p>Comprehensive cloud and DevOps solutions tailored for enterprise success</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cloud"></i>
-                    </div>
-                    <h3>Cloud Architecture</h3>
-                    <p>Design and implement scalable, secure cloud infrastructure on AWS, Azure, and GCP with enterprise-grade reliability.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Multi-cloud strategies</li>
-                        <li><i class="fas fa-check"></i> Cost optimization</li>
-                        <li><i class="fas fa-check"></i> High availability design</li>
-                    </ul>
-                </div>
-                <div class="service-card featured">
-                    <div class="service-badge">Most Popular</div>
-                    <div class="service-icon">
-                        <i class="fas fa-infinity"></i>
-                    </div>
-                    <h3>DevOps Automation</h3>
-                    <p>Streamline your development lifecycle with CI/CD pipelines, infrastructure as code, and automated deployments.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> CI/CD pipeline setup</li>
-                        <li><i class="fas fa-check"></i> Infrastructure as Code</li>
-                        <li><i class="fas fa-check"></i> Automated testing</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-dharmachakra"></i>
-                    </div>
-                    <h3>Kubernetes & Containers</h3>
-                    <p>Orchestrate containerized applications with Kubernetes, Docker, and modern container technologies.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Container orchestration</li>
-                        <li><i class="fas fa-check"></i> Microservices architecture</li>
-                        <li><i class="fas fa-check"></i> Auto-scaling solutions</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Security & Compliance</h3>
-                    <p>Implement zero-trust security models, compliance frameworks, and advanced threat protection.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Zero-trust architecture</li>
-                        <li><i class="fas fa-check"></i> Compliance automation</li>
-                        <li><i class="fas fa-check"></i> Security monitoring</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Monitoring & Observability</h3>
-                    <p>Gain complete visibility into your systems with advanced monitoring, logging, and alerting solutions.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Real-time monitoring</li>
-                        <li><i class="fas fa-check"></i> Custom dashboards</li>
-                        <li><i class="fas fa-check"></i> Predictive analytics</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cogs"></i>
-                    </div>
-                    <h3>Migration & Modernization</h3>
-                    <p>Seamlessly migrate legacy systems to cloud-native architectures with minimal downtime.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> Legacy modernization</li>
-                        <li><i class="fas fa-check"></i> Zero-downtime migration</li>
-                        <li><i class="fas fa-check"></i> Performance optimization</li>
-                    </ul>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-layer-group"></i>
-                    </div>
-                    <h3>SAP Services in the Cloud</h3>
-                    <p>Comprehensive SAP cloud solutions including migration, optimization, and managed services for enterprise SAP environments.</p>
-                    <ul class="service-features">
-                        <li><i class="fas fa-check"></i> SAP S/4HANA cloud migration</li>
-                        <li><i class="fas fa-check"></i> SAP system optimization</li>
-                        <li><i class="fas fa-check"></i> Managed SAP services</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section alt" id="ai">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">AI services</span>
+      <h2>AI that does real work in your business</h2>
+      <p class="lead">We focus on use cases with a clear payoff, and build them so you can trust the results.</p>
+    </div>
+    <div class="cards"><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 20.5l1.4-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 11.5h.01M12.5 11.5h.01M16.5 11.5h.01"/></svg></div><h3>AI assistants on your data</h3><p>Answer customer and staff questions from your own documents and knowledge bases, with sources shown and access rules respected.</p></article><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="12" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.5" r="1"/><path d="M9 13.5v1M15 13.5v1M1.5 13v2M22.5 13v2"/></svg></div><h3>AI agents &amp; automation</h3><p>Hand off repetitive, multi-step work such as triage, data entry and report drafting, with human review where it matters.</p></article><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5v5M15 2.5v5M6 7.5h12v4a6 6 0 0 1-12 0v-4ZM12 17.5v4"/></svg></div><h3>AI features in your product</h3><p>Add search, summarization, classification or data extraction to your existing application through secure APIs.</p></article><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>LLMOps &amp; AI platform</h3><p>Deploy, evaluate and monitor models in production, with quality, latency and cost tracked from day one.</p></article><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.7 3.2 7.8 7.5 9 4.3-1.2 7.5-4.3 7.5-9V6L12 3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>AI security &amp; governance</h3><p>Guardrails against prompt injection and data leakage, access controls, audit logging and usage policies.</p></article><article class="card reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></div><h3>AI strategy &amp; readiness</h3><p>Find the use cases worth doing, check whether your data is ready, and get a realistic plan before you build.</p></article></div>
+    <div class="section-cta"><a class="btn btn-outline" href="ai-services.html">All AI services and example use cases <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
 
-    <!-- Solutions Section -->
-    <section id="solutions" class="solutions">
-        <div class="container">
-            <div class="section-header">
-                <h2>Enterprise <span class="gradient-text">Solutions</span></h2>
-                <p>Industry-specific solutions designed for maximum impact</p>
-            </div>
-            <div class="solutions-grid">
-                <div class="solution-item">
-                    <div class="solution-icon">
-                        <i class="fas fa-rocket"></i>
-                    </div>
-                    <h3>Startup Acceleration</h3>
-                    <p>Rapid cloud deployment and DevOps setup for fast-growing startups</p>
-                </div>
-                <div class="solution-item">
-                    <div class="solution-icon">
-                        <i class="fas fa-building"></i>
-                    </div>
-                    <h3>Enterprise Transformation</h3>
-                    <p>Large-scale digital transformation with enterprise-grade security</p>
-                </div>
-                <div class="solution-item">
-                    <div class="solution-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <h3>Healthcare Compliance</h3>
-                    <p>HIPAA-compliant cloud solutions for healthcare organizations</p>
-                </div>
-                <div class="solution-item">
-                    <div class="solution-icon">
-                        <i class="fas fa-university"></i>
-                    </div>
-                    <h3>Financial Services</h3>
-                    <p>Secure, compliant cloud infrastructure for financial institutions</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section white" id="start">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Ways to start</span>
+      <h2>Start small, then scale what works</h2>
+      <p class="lead">Three focused starting points. Each is scoped and quoted after a free call.</p>
+    </div>
+    <div class="offers"><article class="offer reveal"><span class="tag">AI</span><h3>AI Opportunity Workshop</h3><p>Find the AI use cases that are worth doing in your business, and the ones that are not.</p><ul class="checks"><li>Review of your processes, data and tools</li><li>Shortlist of high-value use cases</li><li>Pilot plan with effort, cost and risk estimate</li></ul>
+<a class="btn btn-outline" href="#contact" data-service="AI strategy &amp; readiness">Ask about this <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="offer reveal"><span class="tag">AI</span><h3>AI Pilot</h3><p>A working proof of concept for one use case, tested on your own data.</p><ul class="checks"><li>Built in your cloud account if needed</li><li>Measured for accuracy, speed and running cost</li><li>A clear recommendation: scale it, change it or stop</li></ul>
+<a class="btn btn-outline" href="#contact" data-service="AI agents &amp; workflow automation">Ask about this <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="offer reveal"><span class="tag">Cloud &amp; DevOps</span><h3>Cloud &amp; DevOps Health Check</h3><p>A practical review of your cloud setup before you scale, or before you add AI on top.</p><ul class="checks"><li>Architecture, security and reliability review</li><li>CI/CD and infrastructure-as-code review</li><li>Prioritized list of fixes and cost savings</li></ul>
+<a class="btn btn-outline" href="#contact" data-service="Cloud architecture &amp; migration">Ask about this <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
+  </div>
+</section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2>Meet the <span class="gradient-text">Visionary Founders</span></h2>
-                <p>Founded by a dynamic married duo combining technical excellence with business acumen</p>
-            </div>
-            
-            <!-- Founders Section -->
-            <div class="founders-section">
-                <div class="founders-grid">
-                    <div class="founder-card">
-                        <div class="founder-avatar">
-                            <div class="avatar-placeholder">
-                                <i class="fas fa-user-tie"></i>
-                            </div>
-                        </div>
-                        <div class="founder-info">
-                            <h3>Sonali</h3>
-                            <h4 class="founder-title">CEO & Co-Founder</h4>
-                            <p class="founder-description">
-                                With an MBA background and extensive experience at global conglomerates, 
-                                Sonali brings strategic vision and business excellence to Sylvarin Tech. 
-                                Her software development roots combined with executive leadership drive 
-                                the company's mission to transform enterprise infrastructure.
-                            </p>
-                            <div class="founder-expertise">
-                                <span class="expertise-tag">Strategic Leadership</span>
-                                <span class="expertise-tag">Business Development</span>
-                                <span class="expertise-tag">Enterprise Solutions</span>
-                            </div>
-                            <div class="founder-social-links">
-                                <a href="mailto:sonali@sylvarintech.com" class="social-link email-link" title="Email Sonali">
-                                    <i class="fas fa-envelope"></i>
-                                    <span class="email-address">sonali@sylvarintech.com</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="founder-card">
-                        <div class="founder-avatar">
-                            <div class="avatar-placeholder">
-                                <i class="fas fa-code"></i>
-                            </div>
-                        </div>
-                        <div class="founder-info">
-                            <h3>Rohit</h3>
-                            <h4 class="founder-title">CTO & Co-Founder</h4>
-                            <p class="founder-description">
-                                A B.Tech graduate with deep technical expertise gained from working 
-                                with global conglomerates, Rohit leads the technical innovation at 
-                                Sylvarin Tech. His software development background ensures cutting-edge 
-                                solutions that scale with enterprise needs.
-                            </p>
-                            <div class="founder-expertise">
-                                <span class="expertise-tag">Cloud Architecture</span>
-                                <span class="expertise-tag">DevOps Engineering</span>
-                                <span class="expertise-tag">Technical Leadership</span>
-                            </div>
-                            <div class="founder-social-links">
-                                <a href="mailto:rohit@sylvarintech.com" class="social-link email-link" title="Email Rohit">
-                                    <i class="fas fa-envelope"></i>
-                                    <span class="email-address">rohit@sylvarintech.com</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="company-story">
-                    <div class="story-content">
-                        <h3>Our <span class="gradient-text">Story</span></h3>
-                        <p>
-                            Sylvarin Tech was born from the shared vision of Sonali and Rohit, 
-                            a married couple who combined their complementary expertise to bridge 
-                            the gap between business strategy and technical excellence. With their 
-                            combined experience from global conglomerates and deep software development 
-                            backgrounds, they recognized the need for cloud and DevOps solutions 
-                            that truly understand both the technical and business challenges 
-                            enterprises face today.
-                        </p>
-                        <p>
-                            Together, they've built Sylvarin Tech as more than just a services 
-                            company—it's a partnership-driven organization that treats every 
-                            client's success as their own.
-                        </p>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Why Choose Us Section -->
-            <div class="why-choose-us">
-                <h3>Why Choose <span class="gradient-text">Sylvarin Tech</span>?</h3>
-                <div class="about-features">
-                    <div class="feature">
-                        <i class="fas fa-award"></i>
-                        <div>
-                            <h4>Certified Experts</h4>
-                            <p>AWS, Azure, and GCP certified professionals with deep industry expertise</p>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-bolt"></i>
-                        <div>
-                            <h4>Rapid Deployment</h4>
-                            <p>Get your infrastructure up and running in days, not months</p>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-shield"></i>
-                        <div>
-                            <h4>Enterprise Security</h4>
-                            <p>Bank-grade security and compliance built into every solution</p>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-headset"></i>
-                        <div>
-                            <h4>24/7 Support</h4>
-                            <p>Round-the-clock monitoring and support for mission-critical systems</p>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-handshake"></i>
-                        <div>
-                            <h4>Partnership Approach</h4>
-                            <p>We work as an extension of your team, not just another vendor</p>
-                        </div>
-                    </div>
-                    <div class="feature">
-                        <i class="fas fa-chart-line"></i>
-                        <div>
-                            <h4>Proven Track Record</h4>
-                            <p>Success stories from startups to Fortune 500 companies</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Tech Stack Visual -->
-            <div class="tech-showcase">
-                <h3>Our <span class="gradient-text">Technology Stack</span></h3>
-                <div class="tech-stack">
-                    <div class="tech-item"><i class="fab fa-aws"></i></div>
-                    <div class="tech-item"><i class="fab fa-microsoft"></i></div>
-                    <div class="tech-item"><i class="fab fa-google"></i></div>
-                    <div class="tech-item"><i class="fab fa-docker"></i></div>
-                    <div class="tech-item"><i class="fas fa-dharmachakra"></i></div>
-                    <div class="tech-item"><i class="fab fa-jenkins"></i></div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section dark grid-bg" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>A clear process, from first call to handover</h2>
+    </div>
+    <ol class="steps"><li class="step reveal"><h3>Free 30-minute call</h3><p>You describe the problem. We ask questions and tell you plainly whether, and how, we can help.</p></li><li class="step reveal"><h3>Written proposal</h3><p>A clear scope, timeline and cost estimate before any work starts.</p></li><li class="step reveal"><h3>Build in short cycles</h3><p>Regular demos so you see progress early and can steer as we go.</p></li><li class="step reveal"><h3>Handover &amp; support</h3><p>Documentation, knowledge transfer and optional ongoing support. You own all code and infrastructure.</p></li></ol>
+  </div>
+</section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2>Ready to <span class="gradient-text">Transform</span> Your Infrastructure?</h2>
-                <p>Let's discuss how we can accelerate your cloud journey</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email Us</h4>
-                            <p><a href="mailto:info@sylvarintech.com">info@sylvarintech.com</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>Call Us</h4>
-                            <p><a href="tel:+1-555-SYLVARIN">+1 (555) SYLVARIN</a></p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-calendar"></i>
-                        <div>
-                            <h4>Schedule a Consultation</h4>
-                            <p><a href="https://calendly.com/sylvarin-info" target="_blank" rel="noopener noreferrer">Book a free 30-minute strategy session</a></p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form id="contactForm" action="https://formspree.io/f/xldlbyzz" method="POST">
-                        <div class="form-group">
-                            <label for="name">Your Name:</label>
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Your Email:</label>
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="company">Company:</label>
-                            <input type="text" id="company" name="company" placeholder="Company">
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service Needed:</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select a Service</option>
-                                <option value="cloud-architecture">Cloud Architecture</option>
-                                <option value="devops-automation">DevOps Automation</option>
-                                <option value="kubernetes">Kubernetes & Containers</option>
-                                <option value="security">Security & Compliance</option>
-                                <option value="monitoring">Monitoring & Observability</option>
-                                <option value="migration">Migration & Modernization</option>
-                                <option value="sap-services">SAP Services in the Cloud</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Your Message:</label>
-                            <textarea id="message" name="message" placeholder="Tell us about your project" rows="4" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <i class="fas fa-paper-plane"></i>
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="section" id="approach">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our approach</span>
+      <h2>How we build</h2>
+    </div>
+    <div class="principles"><div class="principle reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Business value first</h3><p>We start from the outcome you need, not from the newest model or tool.</p></div><div class="principle reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="m7.5 15 4-4 3 3 5.5-6"/></svg></div><h3>Measured, not guessed</h3><p>AI features ship with tests and evaluations, so you know how well they actually work.</p></div><div class="principle reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3M12 15v2"/></svg></div><h3>Your data stays yours</h3><p>Least-privilege access, and private deployments inside your own cloud account when needed.</p></div><div class="principle reveal"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.8-8.8M16 7l3 3M13.5 9.5l2 2"/></svg></div><h3>You own everything</h3><p>Code, infrastructure-as-code and documentation are handed over to you.</p></div></div>
+  </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <i class="fas fa-cloud-arrow-up"></i>
-                        <span>Sylvarin Tech</span>
-                    </div>
-                    <p>Elite Cloud & DevOps Solutions for the Digital Future</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Services</h4>
-                        <ul>
-                            <li><a href="#services">Cloud Architecture</a></li>
-                            <li><a href="#services">DevOps Automation</a></li>
-                            <li><a href="#services">Kubernetes</a></li>
-                            <li><a href="#services">Security</a></li>
-                            <li><a href="#services">SAP Services</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Solutions</h4>
-                        <ul>
-                            <li><a href="#solutions">Startup Acceleration</a></li>
-                            <li><a href="#solutions">Enterprise Transformation</a></li>
-                            <li><a href="#solutions">Healthcare Compliance</a></li>
-                            <li><a href="#solutions">Financial Services</a></li>
-                        </ul>
-                    </div>
-                    <div class="footer-column">
-                        <h4>Company</h4>
-                        <ul>
-                            <li><a href="#about">About Us</a></li>
-                            <li><a href="#contact">Contact</a></li>
-                            <li><a href="#">Careers</a></li>
-                            <li><a href="#">Blog</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Sylvarin Tech. All rights reserved. | Privacy Policy | Terms of Service</p>
-            </div>
-        </div>
-    </footer>
+<section class="section alt" id="faq">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Common questions</h2>
+    </div>
+    <div class="faq"><details><summary>What kinds of businesses do you work with?</summary><p>Startups, small and mid-sized companies, and teams inside larger organizations that need a specific AI or cloud project delivered. If you are not sure whether we are a fit, a free 30-minute call is the quickest way to find out.</p></details><details><summary>Which AI models and platforms do you use?</summary><p>We choose based on your data, budget and compliance needs. Common options include OpenAI and Azure OpenAI, Anthropic Claude, Amazon Bedrock, Google Vertex AI, and open-source models when self-hosting makes more sense.</p></details><details><summary>Will our data be used to train AI models?</summary><p>We design solutions so your data stays under your control, for example by using business API plans that do not train on your inputs, or by hosting models inside your own cloud account. We walk you through the options before anything is built.</p></details><details><summary>Can you work with our existing team?</summary><p>Yes. We can build alongside your engineers, review your architecture, or take ownership of a defined piece of work and hand it over with documentation.</p></details><details><summary>How much does a project cost?</summary><p>It depends on scope. After a free call we send a written proposal with a clear scope, timeline and cost estimate, so you know what you are agreeing to before any work starts.</p></details><details><summary>Where are you based, and which time zones do you cover?</summary><p>We work remotely and schedule calls across time zones in Asia, Europe, the Middle East and the Americas.</p></details></div>
+  </div>
+</section>
 
-    <script src="script.js"></script>
+<section class="section dark grid-bg" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Tell us what you&rsquo;re working on</h2>
+      <p class="lead">Share a few lines about your project or problem and we&rsquo;ll reply by email. Prefer to talk? Book a free 30-minute call.</p>
+      <div class="contact-methods">
+        <a class="contact-method" href="mailto:info@sylvarintech.com"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></div><span><small>Email us</small><strong>info@sylvarintech.com</strong></span></a>
+        <a class="contact-method" href="https://calendly.com/sylvarin-info" target="_blank" rel="noopener"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><span><small>Free 30-minute call</small><strong>Pick a time on Calendly</strong></span></a>
+      </div>
+    </div>
+    <form class="form" id="contact-form" action="https://formspree.io/f/xldlbyzz" method="POST" novalidate>
+      <h3>Send us a message</h3>
+      <input type="hidden" name="_subject" value="New enquiry from sylvarin.tech">
+      <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <div class="row">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="f-company">Company <span class="opt">(optional)</span></label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="f-service">Interested in</label><select id="f-service" name="service"><option value="">Select an option</option><option value="AI assistants &amp; chatbots (RAG)">AI assistants &amp; chatbots (RAG)</option><option value="AI agents &amp; workflow automation">AI agents &amp; workflow automation</option><option value="AI features in my product">AI features in my product</option><option value="LLMOps &amp; AI platform">LLMOps &amp; AI platform</option><option value="AI security &amp; governance">AI security &amp; governance</option><option value="AI strategy &amp; readiness">AI strategy &amp; readiness</option><option value="Cloud architecture &amp; migration">Cloud architecture &amp; migration</option><option value="DevOps, CI/CD &amp; IaC">DevOps, CI/CD &amp; IaC</option><option value="Kubernetes &amp; containers">Kubernetes &amp; containers</option><option value="Security, monitoring &amp; cost">Security, monitoring &amp; cost</option><option value="SAP on the cloud">SAP on the cloud</option><option value="Not sure yet">Not sure yet</option></select></div>
+      </div>
+      <div class="field"><label for="f-message">How can we help?</label><textarea id="f-message" name="message" required placeholder="A few lines about your goal, current setup and timeline."></textarea></div>
+      <button class="btn btn-primary" type="submit">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-note">We use your details only to reply to you. See our <a href="privacy.html">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg-f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E43D12"/><stop offset="1" stop-color="#EFB11D"/></linearGradient></defs><path fill="url(#lg-f)" d="M9 26a7.5 7.5 0 0 1-1-14.9A9.5 9.5 0 0 1 26 12.6 6.8 6.8 0 0 1 24.6 26H9Z"/><path d="M16 22v-8.5m-3.6 3.6L16 13.5l3.6 3.6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sylvarin Tech</span></a>
+        <p>AI, cloud and DevOps engineering for growing businesses.</p>
+        <p><a href="mailto:info@sylvarintech.com">info@sylvarintech.com</a></p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="ai-services.html">AI Services</a></li>
+          <li><a href="cloud-devops.html">Cloud &amp; DevOps</a></li>
+          <li><a href="./#start">Ways to start</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="./#process">How we work</a></li>
+          <li><a href="./#faq">FAQ</a></li>
+          <li><a href="./#contact">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Sylvarin Tech. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js" defer></script>
 </body>
 </html>
